@@ -1,0 +1,10 @@
+
+{
+  "name": "ascendra-node-app",
+  "version": "1.0.0",
+  "description": "Jenkins CI practical",
+  "scripts": {
+    "test": "node test.js",
+    "build": "node build.js"
+  }
+}
